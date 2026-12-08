@@ -6,7 +6,7 @@ import { projects } from "@/data/projects";
 
 // Isi URL akun masing-masing di sini. Kalau masih kosong, nama platform tetap tampil tanpa tautan.
 const socialLinks: { label: string; href: string }[] = [
-  { label: "INSTAGRAM", href: "https://www.instagram.com/syawaliputrahafidin/" },
+  { label: "INSTAGRAM", href: "https://www.instagram.com/sywlph/" },
   { label: "LINKEDIN", href: "https://www.linkedin.com/in/syawali-putra-hafidin-496861310" },
   { label: "GITHUB", href: "https://github.com/Cstanz" },
 ];
